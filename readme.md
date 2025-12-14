@@ -42,5 +42,7 @@ All tables are normalized and linked using foreign keys.
 ---
 
 ## API Endpoints
+All REST API endpoints are documented and tested using Postman.
 
-lin
+A Postman collection is included in this repository: **LinkedIn Scrape API.postman_collection.json**
+
